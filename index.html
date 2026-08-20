@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Óculos com Sensor Ultrassônico - Projeto de Auxílio à Mobilidade</title>
+    <meta name="description" content="Projeto de óculos inteligentes com sensor ultrassônico HC-SR04 e M5StickC Plus 2 para detecção de obstáculos. Impressão 3D e eletrônica embarcada.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <nav class="nav-container">
+            <a href="index.html" class="logo">Óculos<span>Sensor</span></a>
+
+            <ul class="nav-list">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="funcionalidades.html">Funcionalidades</a></li>
+                <li><a href="contato.html">Contato</a></li>
+                <li><a href="contato.html" class="nav-cta">Sobre o Projeto</a></li>
+            </ul>
+
+            <div class="menu-toggle" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="particles" id="particles"></div>
+
+        <div class="hero-content">
+            <div class="hero-badge">Projeto de Tecnologia Assistiva</div>
+            <h1>Óculos com <span>Sensor Ultrassônico</span></h1>
+            <p>Projeto de óculos inteligentes que utiliza o sensor HC-SR04 e o microcontrolador M5StickC Plus 2 para detectar obstáculos à frente do usuário, auxiliando na mobilidade e segurança.</p>
+            <div class="hero-buttons">
+                <a href="funcionalidades.html" class="btn btn-primary">Especificações Técnicas &rarr;</a>
+                <a href="contato.html" class="btn btn-secondary">Sobre o Projeto</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="section about-section">
+        <div class="about-grid">
+            <div class="about-image animate-on-scroll">
+                <img src="img/oculos-montado.png" alt="Vistas do óculos montado: frontal, superior, superior aberta e traseira com dimensões em milímetros">
+            </div>
+            <div class="about-content animate-on-scroll animate-delay-2">
+                <div class="section-badge">Sobre o Projeto</div>
+                <h3>Óculos Inteligentes para Detecção de Obstáculos</h3>
+                <p>Este projeto consiste no desenvolvimento de óculos equipados com um sensor ultrassônico HC-SR04, capaz de detectar obstáculos em um alcance de 2 cm a 400 cm com precisão de +/-3 mm. O módulo M5StickC Plus 2, posicionado na parte superior da armação, processa os dados do sensor e exibe informações em tempo real no seu display OLED integrado.</p>
+                <p>Toda a estrutura mecânica é projetada para impressão 3D em FDM, utilizando material PLA ou PETG, com altura de camada de 0,2 mm e preenchimento de 20%. As peças se encaixam e são fixadas com parafusos M2, resultando em um dispositivo leve, ergonômico e funcional, com dimensões compactas de apenas 143 mm de largura por 47 mm de altura.</p>
+
+                <div class="about-stats">
+                    <div class="stat-item">
+                        <div class="stat-number">8</div>
+                        <div class="stat-label">Peças Impressas em 3D</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">400cm</div>
+                        <div class="stat-label">Alcance do Sensor</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">143mm</div>
+                        <div class="stat-label">Largura dos Óculos</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="section-header animate-on-scroll">
+            <div class="section-badge">Componentes</div>
+            <h2>Peças e Eletrônica do Projeto</h2>
+            <p>O projeto combina peças impressas em 3D com componentes eletrônicos de fácil acesso, formando um sistema modular e funcional para detecção de distância.</p>
+        </div>
+
+        <div class="features-grid">
+            <!-- Card 1 -->
+            <div class="feature-card animate-on-scroll animate-delay-1">
+                <div class="feature-icon icon-blue">&#128269;</div>
+                <h3>Sensor Ultrassônico HC-SR04</h3>
+                <p>Sensor de distância com dois transdutores piezoelétricos operando a 40 kHz. Possui 4 pinos (VCC, TRIG, ECHO, GND) e mede distâncias de 2 cm a 400 cm com precisão de +/-3 mm. Dimensões: 45 x 20 x 15 mm.</p>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="feature-card animate-on-scroll animate-delay-2">
+                <div class="feature-icon icon-red">&#128187;</div>
+                <h3>M5StickC Plus 2</h3>
+                <p>Microcontrolador compacto com display OLED, Wi-Fi, Bluetooth, USB-C e slot MicroSD. Dimensions: 54 x 24 x 13,7 mm. Processa os dados do sensor e exibe informações de distância em tempo real na tela.</p>
+            </div>
+
+            <div class="feature-card animate-on-scroll animate-delay-3">
+                <div class="feature-icon icon-dark">&#128295;</div>
+                <h3>Estrutura 3D (PLA/PETG)</h3>
+                <p>8 peças impressas em 3D via FDM: frontal, suportes, base, hastes, dobradiças, capas e travas. Espessura de paredes de 2 mm, tolerância de encaixe de 0,2 a 0,3 mm. Tempo de impressão: 8 a 12 horas.</p>
+            </div>
+
+            <div class="feature-card animate-on-scroll animate-delay-1">
+                <div class="feature-icon icon-red">&#128736;</div>
+                <h3>Fixação por Parafusos</h3>
+                <p>Montagem por encaixe + parafusos M2: 6 parafusos M2 x 6 mm para suportes menores e 2 parafusos M2 x 8 mm para a base frontal. Sistema modular que permite fácil manutenção e substituição de componentes.</p>
+            </div>
+
+            <div class="feature-card animate-on-scroll animate-delay-2">
+                <div class="feature-icon icon-blue">&#128200;</div>
+                <h3>Display OLED Integrado</h3>
+                <p>A tela OLED do M5StickC Plus 2 exibe em tempo real a distância dos obstáculos detectados pelo sensor HC-SR04, fornecendo feedback visual imediato ao usuário com indicações claras e legíveis.</p>
+            </div>
+
+            <div class="feature-card animate-on-scroll animate-delay-3">
+                <div class="feature-icon icon-dark">&#9881;</div>
+                <h3>Design Ergonômico</h3>
+                <p>Armação com 143 mm de largura, hastes de 153 mm com curvatura para conforto atrás das orelhas. Peso reduzido graças ao preenchimento de 20% e paredes de 2 mm. Design ergonômico para uso prolongado.</p>
+            </div>
+        </div>
+
+        <div style="text-align: center; margin-top: 3rem;" class="animate-on-scroll">
+            <a href="funcionalidades.html" class="btn btn-outline">Ver Especificações Completas &rarr;</a>
+        </div>
+    </section>
+
+    <section class="cta-section">
+        <div class="cta-content animate-on-scroll">
+            <h2>Conheça os Detalhes Técnicos</h2>
+            <p>Veja todas as dimensões, peças, ordem de montagem e especificações do projeto nas páginas de funcionalidades e contato.</p>
+            <a href="funcionalidades.html" class="btn btn-primary">Ver Especificações &rarr;</a>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a href="index.html" class="logo">Óculos<span>Sensor</span></a>
+                <p>Projeto de óculos inteligentes com sensor ultrassônico HC-SR04 e M5StickC Plus 2. Estrutura impressa em 3D para auxílio à mobilidade e detecção de obstáculos.</p>
+                <div class="contact-social">
+                    <a href="#" class="social-link" aria-label="GitHub">GH</a>
+                    <a href="#" class="social-link" aria-label="LinkedIn">Li</a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Navegação</h4>
+                <a href="index.html">Home</a>
+                <a href="funcionalidades.html">Funcionalidades</a>
+                <a href="contato.html">Contato</a>
+            </div>
+            <div class="footer-col">
+                <h4>Componentes</h4>
+                <a href="funcionalidades.html">HC-SR04</a>
+                <a href="funcionalidades.html">M5StickC Plus 2</a>
+                <a href="funcionalidades.html">Peças 3D</a>
+            </div>
+            <div class="footer-col">
+                <h4>Projeto</h4>
+                <a href="#">Impressão 3D (FDM)</a>
+                <a href="#">Microcontrolador</a>
+                <a href="#">Sensoriamento</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Projeto Óculos com Sensor Ultrassônico. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <button class="scroll-top" id="scrollTop" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">&#8593;</button>
+
+    <script src="script.js"></script>
+</body>
+</html>

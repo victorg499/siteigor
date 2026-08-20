@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato - Óculos com Sensor Ultrassônico</title>
+    <meta name="description" content="Entre em contato sobre o projeto de óculos com sensor ultrassônico. Colabore, tire dúvidas ou solicite informações sobre a montagem e impressão 3D.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <nav class="nav-container">
+            <a href="index.html" class="logo">Óculos<span>Sensor</span></a>
+
+            <ul class="nav-list">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="funcionalidades.html">Funcionalidades</a></li>
+                <li><a href="contato.html" class="active">Contato</a></li>
+                <li><a href="contato.html" class="nav-cta">Sobre o Projeto</a></li>
+            </ul>
+
+            <div class="menu-toggle" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <section class="page-hero">
+        <h1>Sobre o Projeto</h1>
+        <p>Saiba mais sobre a ideia por trás dos óculos com sensor ultrassônico, os materiais utilizados e entre em contato para colaborar ou esclarecer dúvidas.</p>
+        <div class="breadcrumb">
+            <a href="index.html">Home</a> &nbsp;/&nbsp; Contato
+        </div>
+    </section>
+
+    <section class="section about-section">
+        <div class="about-grid">
+            <div class="about-image animate-on-scroll">
+                <img src="img/vista-explodida.png" alt="Lista explodida completa do projeto mostrando todos os 8 componentes e a ordem de montagem">
+            </div>
+            <div class="about-content animate-on-scroll animate-delay-2">
+                <div class="section-badge">Contexto</div>
+                <h3>Tecnologia Assistiva Vestível</h3>
+                <p>O projeto de óculos com sensor ultrassônico nasce da necessidade de criar um dispositivo acessível e funcional para detecção de obstáculos. Utilizando componentes eletrônicos de baixo custo e peças impressas em 3D, o sistema integra o sensor HC-SR04 ao M5StickC Plus 2 para fornecer feedback em tempo real sobre a presença de objetos à frente do usuário.</p>
+                <p>A estrutura foi inteiramente modelada para impressão 3D FDM, com 8 peças em PLA ou PETG que se encaixam e são fixadas com parafusos M2. O design modular permite fácil substituição de qualquer componente, tanto eletrônico quanto mecânico, facilitando manutenção, upgrades e adaptações conforme a necessidade do usuário.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section contact-section">
+        <div class="contact-grid">
+
+            <div class="contact-info animate-on-scroll">
+                <h3>Materiais e Componentes Utilizados</h3>
+                <p>Este projeto utiliza componentes eletrônicos acessíveis e peças fabricadas por impressão 3D. A lista abaixo resume os materiais principais necessários para a montagem completa do dispositivo.</p>
+
+                <div class="contact-item">
+                    <div class="contact-icon">&#128269;</div>
+                    <div class="contact-item-text">
+                        <h4>Sensor Ultrassônico</h4>
+                        <p>HC-SR04 (45 x 20 x 15 mm)</p>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <div class="contact-icon">&#128187;</div>
+                    <div class="contact-item-text">
+                        <h4>Microcontrolador</h4>
+                        <p>M5StickC Plus 2 (54 x 24 x 13,7 mm)</p>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <div class="contact-icon">&#128295;</div>
+                    <div class="contact-item-text">
+                        <h4>Impressão 3D</h4>
+                        <p>8 peças em PLA/PETG (FDM, 0,2mm, 20%)</p>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <div class="contact-icon">&#128296;</div>
+                    <div class="contact-item-text">
+                        <h4>Fixação</h4>
+                        <p>6x Parafuso M2x6mm + 2x Parafuso M2x8mm</p>
+                    </div>
+                </div>
+
+                <div class="contact-social">
+                    <a href="#" class="social-link" aria-label="GitHub">GH</a>
+                    <a href="#" class="social-link" aria-label="LinkedIn">Li</a>
+                </div>
+            </div>
+
+            <div class="contact-form-wrapper animate-on-scroll animate-delay-2">
+                <h3>Envie sua Mensagem</h3>
+
+                <form id="contactForm" onsubmit="handleSubmit(event)">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="nome">Seu Nome</label>
+                            <input type="text" id="nome" name="nome" placeholder="Digite seu nome completo" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Seu E-mail</label>
+                            <input type="email" id="email" name="email" placeholder="seu@email.com" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="assunto">Assunto</label>
+                        <select id="assunto" name="assunto" required>
+                            <option value="">Selecione o assunto</option>
+                            <option value="duvidas">Dúvidas sobre o Projeto</option>
+                            <option value="montagem">Ajuda com Montagem</option>
+                            <option value="impressao">Impressão 3D</option>
+                            <option value="colaboracao">Colaboração</option>
+                            <option value="outro">Outro Assunto</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="mensagem">Sua Mensagem</label>
+                        <textarea id="mensagem" name="mensagem" placeholder="Descreva sua dúvida ou sugestão..." required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn-submit">Enviar Mensagem &rarr;</button>
+                </form>
+
+                <div class="form-success" id="formSuccess">
+                    <div class="success-icon">&#10003;</div>
+                    <h3>Mensagem Enviada com Sucesso!</h3>
+                    <p>Obrigado pelo interesse no projeto! Retornaremos em breve.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a href="index.html" class="logo">Óculos<span>Sensor</span></a>
+                <p>Projeto de óculos inteligentes com sensor ultrassônico HC-SR04 e M5StickC Plus 2. Estrutura impressa em 3D para auxílio à mobilidade e detecção de obstáculos.</p>
+                <div class="contact-social">
+                    <a href="#" class="social-link" aria-label="GitHub">GH</a>
+                    <a href="#" class="social-link" aria-label="LinkedIn">Li</a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Navegação</h4>
+                <a href="index.html">Home</a>
+                <a href="funcionalidades.html">Funcionalidades</a>
+                <a href="contato.html">Contato</a>
+            </div>
+            <div class="footer-col">
+                <h4>Componentes</h4>
+                <a href="#">HC-SR04</a>
+                <a href="#">M5StickC Plus 2</a>
+                <a href="#">Peças 3D</a>
+            </div>
+            <div class="footer-col">
+                <h4>Projeto</h4>
+                <a href="#">Impressão 3D (FDM)</a>
+                <a href="#">Microcontrolador</a>
+                <a href="#">Sensoriamento</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Projeto Óculos com Sensor Ultrassônico. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <button class="scroll-top" id="scrollTop" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">&#8593;</button>
+
+    <script src="script.js"></script>
+</body>
+</html>

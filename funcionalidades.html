@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Funcionalidades - Óculos com Sensor Ultrassônico</title>
+    <meta name="description" content="Especificações técnicas completas do projeto: sensor HC-SR04, M5StickC Plus 2, peças impressas em 3D, dimensões e ordem de montagem.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <nav class="nav-container">
+            <a href="index.html" class="logo">Óculos<span>Sensor</span></a>
+
+            <ul class="nav-list">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="funcionalidades.html" class="active">Funcionalidades</a></li>
+                <li><a href="contato.html">Contato</a></li>
+                <li><a href="contato.html" class="nav-cta">Sobre o Projeto</a></li>
+            </ul>
+
+            <div class="menu-toggle" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <section class="page-hero">
+        <h1>Funcionalidades e Especificações</h1>
+        <p>Conheça em detalhes cada componente eletrônico, peça impressa em 3D, dimensões, parâmetros de impressão e a ordem completa de montagem do projeto.</p>
+        <div class="breadcrumb">
+            <a href="index.html">Home</a> &nbsp;/&nbsp; Funcionalidades
+        </div>
+    </section>
+
+    <section class="feature-detail-section">
+        <div class="feature-detail animate-on-scroll">
+            <div class="feature-detail-image">
+                <img src="img/sensor-hcsr04.png" alt="Sensor Ultrassônico HC-SR04 com dimensões reais: 45mm de comprimento, 20mm de altura e 15mm de profundidade, mostrando pinos VCC, TRIG, ECHO e GND">
+            </div>
+            <div class="feature-detail-content">
+                <div class="section-badge">Sensor</div>
+                <h3>Sensor Ultrassônico HC-SR04</h3>
+                <p>O HC-SR04 é o principal sensor do projeto, responsável por detectar obstáculos à frente do usuário. Ele utiliza dois transdutores piezoelétricos que operam a uma frequência de 40 kHz: um emite o pulso ultrassônico (conectado ao pino TRIG) e o outro recebe o eco refletido pelos objetos (conectado ao pino ECHO). A partir do tempo de resposta, o M5StickC Plus 2 calcula a distância do obstáculo.</p>
+                <p>O sensor possui 4 pinos de conexão: VCC (alimentação de 5V), TRIG (disparo do pulso), ECHO (recebimento do eco) e GND (terra). Seus dois transdutores circulares são protegidos por anéis metálicos prateados e possuem telas pretas protetoras. Entre eles está o componente Y1, um cristal oscilador responsável por gerar a frequência de 40 kHz.</p>
+                <ul class="feature-list">
+                    <li>Dimensões: 45,0 x 20,0 x 15,0 mm</li>
+                    <li>Alcance de medição: 2 cm a 400 cm</li>
+                    <li>Precisão: +/- 3 mm</li>
+                    <li>Frequência de operação: 40 kHz</li>
+                    <li>Tensão de alimentação: 5V DC</li>
+                    <li>Pinos: VCC, TRIG, ECHO, GND (padrão 2,54 mm)</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="feature-detail reverse animate-on-scroll">
+            <div class="feature-detail-image">
+                <img src="img/m5stickc.png" alt="M5StickC Plus 2 com dimensões reais: 54mm de comprimento, 24mm de altura e 13,7mm de espessura, com display OLED, USB-C e botões">
+            </div>
+            <div class="feature-detail-content">
+                <div class="section-badge">Microcontrolador</div>
+                <h3>M5StickC Plus 2</h3>
+                <p>O M5StickC Plus 2 é o cérebro do projeto. Trata-se de uma placa de desenvolvimento compacta que integra um microcontrolador com Wi-Fi, Bluetooth, display OLED colorido e conectividade USB-C. Posicionado na parte superior da armação dos óculos através de um suporte dedicado, ele é responsável por processar os dados recebidos do sensor HC-SR04 e exibir a distância dos obstáculos em tempo real na tela.</p>
+                <p>Seu formato compacto de 54 x 24 x 13,7 mm o torna ideal para projetos vestíveis. A tela OLED exibe informações com cores vibrantes (azul, branco e laranja), e os dois botões de navegação permitem interação direta com o usuário. A porta USB-C garante carregamento e programação convenientes, enquanto o slot para cartão MicroSD oferece armazenamento adicional para dados e logs.</p>
+                <ul class="feature-list">
+                    <li>Dimensões: 54,0 x 24,0 x 13,7 mm</li>
+                    <li>Display OLED colorido integrado</li>
+                    <li>Conectividade Wi-Fi e Bluetooth</li>
+                    <li>Porta USB-C para carregamento e programação</li>
+                    <li>Slot para cartão MicroSD</li>
+                    <li>2 botões de navegação</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="feature-detail animate-on-scroll">
+            <div class="feature-detail-image">
+                <img src="img/vista-explodida.png" alt="Lista explodida mostrando a ordem de montagem: frontal, suporte superior, M5StickC Plus 2, suporte do sensor, HC-SR04, base frontal, hastes e dobradiças">
+            </div>
+            <div class="feature-detail-content">
+                <div class="section-badge">Montagem</div>
+                <h3>Ordem de Montagem e Componentes</h3>
+                <p>A montagem do projeto segue uma sequência lógica de 8 passos, conforme a lista explodida. Tudo começa pela frontal (peça única), que serve como base da armação dos óculos. Em seguida, a base frontal é fixada na estrutura, recebendo o suporte do sensor e o próprio HC-SR04. Na parte superior, o suporte do M5StickC é encaixado e o microcontrolador é parafusado. Por fim, as hastes são conectadas à frontal através das dobradiças.</p>
+                <p>A fixação utiliza parafusos M2 em duas medidas: 6 unidades de M2 x 6 mm para componentes menores (suportes) e 2 unidades de M2 x 8 mm para a base frontal. O sistema combina encaixe por pressão com parafusos, garantindo montagem firme e ao mesmo tempo permitindo fácil desmontagem para manutenção ou troca de componentes.</p>
+                <ul class="feature-list">
+                    <li>1 - Frontal (peça única, base da armação)</li>
+                    <li>2 - Suporte Superior (para M5StickC)</li>
+                    <li>3 - M5StickC Plus 2 (microcontrolador)</li>
+                    <li>4 - Suporte do Sensor (para HC-SR04)</li>
+                    <li>5 - Sensor HC-SR04 (detecção de obstáculos)</li>
+                    <li>6 - Base Frontal (fixação dos suportes)</li>
+                    <li>7 - Haste (par, braços dos óculos)</li>
+                    <li>8 - Dobradiça (par, articulação)</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="feature-detail reverse animate-on-scroll">
+            <div class="feature-detail-image">
+                <img src="img/pecas-3d.png" alt="Peças impressas em 3D com dimensões: frontal, suportes, base, hastes, dobradiças, capas laterais e travas internas">
+            </div>
+            <div class="feature-detail-content">
+                <div class="section-badge">Impressão 3D</div>
+                <h3>Peças Impressas em 3D e Dimensões</h3>
+                <p>O projeto requer 8 peças impressas em 3D, todas otimizadas para impressoras FDM. As dimensões e espessuras são projetadas com precisão, utilizando paredes de 2 mm e tolerância de encaixe de 0,2 a 0,3 mm. A frontal (143 x 47 x 18 mm) é a peça maior e serve como base estrutural. Os suportes para o M5StickC (54,4 x 16 x 42 mm) e para o HC-SR04 (46,2 x 24,2 x 34 mm) são encaixados na base frontal (46 x 12 x 34 mm).</p>
+                <p>As hastes (153 x 28 x 18 mm, espessura de 8 mm) são conectadas à frontal através de dobradiças (20 x 18 x 8 mm). Capas laterais (20 x 12 x 4 mm) e travas internas (10 x 8 x 4 mm) completam o conjunto, fornecendo acabamento e fixação precisa. O material recomendado é PLA ou PETG, com altura de camada de 0,2 mm, preenchimento de 20% e tempo estimado de 8 a 12 horas para todas as peças.</p>
+                <ul class="feature-list">
+                    <li>Material: PLA ou PETG</li>
+                    <li>Altura de camada: 0,2 mm</li>
+                    <li>Preenchimento: 20%</li>
+                    <li>Espessura das paredes: 2,0 mm</li>
+                    <li>Tolerância de encaixe: 0,2 a 0,3 mm</li>
+                    <li>Tempo total de impressão: 8 a 12 horas</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="feature-detail animate-on-scroll">
+            <div class="feature-detail-image">
+                <img src="img/oculos-medidas.png" alt="Óculos com sensor mostrando medidas em mm: largura de 143mm, altura de 47mm, sensor de 46mm e M5StickC de 48,2mm">
+            </div>
+            <div class="feature-detail-content">
+                <div class="section-badge">Dimensões</div>
+                <h3>Dimensões do Óculos Montado</h3>
+                <p>Com todas as peças montadas, o óculos apresenta dimensões compactas e proporcionais para uso confortável. A largura total da armação (vista superior aberta) é de 143,0 mm, enquanto a vista lateral mostra um comprimento de 153,0 mm incluindo a haste. A altura total da frontal é de 47,0 mm, acomodando o sensor HC-SR04 (46 mm de largura por 22 mm de altura) e o módulo M5StickC Plus 2 (48,2 mm de largura por 24 mm de altura).</p>
+                <p>Todas as medidas seguem o sistema métrico em milímetros (mm) e foram projetadas considerando a ergonomia facial para uso prolongado. A espessura do módulo do sensor é de 18 mm, mantendo o perfil do dispositivo o mais discreto possível. O design foi validado para garantir que os componentes eletrônicos fiquem firmemente posicionados sem comprometer o conforto.</p>
+                <ul class="feature-list">
+                    <li>Largura total (aberta): 143,0 mm</li>
+                    <li>Comprimento com haste: 153,0 mm</li>
+                    <li>Altura da frontal: 47,0 mm</li>
+                    <li>Sensor HC-SR04: 46,0 x 22,0 x 18,0 mm</li>
+                    <li>M5StickC Plus 2: 48,2 x 24,0 mm (na montagem)</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-section">
+        <div class="cta-content animate-on-scroll">
+            <h2>Tem Interesse no Projeto?</h2>
+            <p>Entre em contato para saber mais sobre o desenvolvimento, impressão 3D ou para colaborar com o projeto.</p>
+            <a href="contato.html" class="btn btn-primary">Entrar em Contato &rarr;</a>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a href="index.html" class="logo">Óculos<span>Sensor</span></a>
+                <p>Projeto de óculos inteligentes com sensor ultrassônico HC-SR04 e M5StickC Plus 2. Estrutura impressa em 3D para auxílio à mobilidade e detecção de obstáculos.</p>
+                <div class="contact-social">
+                    <a href="#" class="social-link" aria-label="GitHub">GH</a>
+                    <a href="#" class="social-link" aria-label="LinkedIn">Li</a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Navegação</h4>
+                <a href="index.html">Home</a>
+                <a href="funcionalidades.html">Funcionalidades</a>
+                <a href="contato.html">Contato</a>
+            </div>
+            <div class="footer-col">
+                <h4>Componentes</h4>
+                <a href="#">HC-SR04</a>
+                <a href="#">M5StickC Plus 2</a>
+                <a href="#">Peças 3D</a>
+            </div>
+            <div class="footer-col">
+                <h4>Projeto</h4>
+                <a href="#">Impressão 3D (FDM)</a>
+                <a href="#">Microcontrolador</a>
+                <a href="#">Sensoriamento</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Projeto Óculos com Sensor Ultrassônico. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <button class="scroll-top" id="scrollTop" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">&#8593;</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
